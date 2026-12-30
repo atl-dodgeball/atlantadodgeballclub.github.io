@@ -1,0 +1,11 @@
+.app-banner { background: var(--ink); color: var(--white); padding: clamp(36px, 6vw, 78px) 0; }
+.app-banner .eyebrow { color: var(--lime); }
+.app-banner h1 { font-size: clamp(2.5rem, 7vw, 6rem); margin-bottom: 20px; }
+.app-banner p:last-child { max-width: 62ch; margin: 0; font-size: 1.1rem; }
+.app-content { max-width: 760px; padding-block: 30px 60px; font-size: 1.06rem; }
+.app-content section { padding: 26px 0; border-bottom: 1px solid var(--line); }
+.app-content h2 { font-size: clamp(1.4rem, 3.4vw, 2rem); letter-spacing: -.035em; line-height: 1.12; margin-bottom: 12px; }
+.app-content p:last-child { margin-bottom: 0; }
+.app-content a, .app-banner a { text-decoration: underline; text-underline-offset: .2em; overflow-wrap: anywhere; }
+.app-content a:hover { text-decoration-thickness: 3px; }
+.app-content nav { display: flex; gap: 16px 28px; flex-wrap: wrap; margin-top: 32px; font-weight: 700; }
